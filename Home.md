@@ -62,3 +62,7 @@
 * https://ourairports.com/help/data-dictionary.html
 * https://github.com/davidmegginson/ourairports-data
 * https://ourairports.com/data/
+
+## Docopt
+* https://towardsdatascience.com/using-docopt-in-python-the-most-user-friendly-command-line-parsing-library-5c6aeac14deb
+* https://python-bloggers.com/2022/03/tools-for-python-scripting-docopt-setup-py-and-configparser/
